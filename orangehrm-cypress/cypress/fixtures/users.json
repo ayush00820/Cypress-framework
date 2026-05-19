@@ -1,0 +1,16 @@
+{
+  "admin": {
+    "username": "Admin",
+    "password": "admin123",
+    "role": "Admin"
+  },
+  "ess": {
+    "username": "ESS_USER",
+    "password": "REPLACE_WITH_ACTUAL_PASSWORD",
+    "role": "ESS"
+  },
+  "invalidUser": {
+    "username": "InvalidUser",
+    "password": "WrongPass123"
+  }
+}

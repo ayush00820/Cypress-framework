@@ -1,0 +1,18 @@
+{
+  "errorMessages": {
+    "invalidCredentials": "Invalid credentials",
+    "requiredField": "Required",
+    "invalidEmail": "Expected format: admin@example.com"
+  },
+  "urls": {
+    "login": "/web/index.php/auth/login",
+    "dashboard": "/web/index.php/dashboard/index",
+    "pim": "/web/index.php/pim/viewEmployeeList",
+    "admin": "/web/index.php/admin/viewSystemUsers",
+    "leave": "/web/index.php/leave/viewLeaveList",
+    "time": "/web/index.php/time/viewEmployeeTimesheet",
+    "recruitment": "/web/index.php/recruitment/viewCandidates",
+    "myInfo": "/web/index.php/pim/viewPersonalDetails",
+    "directory": "/web/index.php/directory/viewDirectory"
+  }
+}
